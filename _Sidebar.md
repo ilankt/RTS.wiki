@@ -1,0 +1,11 @@
+[RTS player wiki](Home)
+
+- [Getting Started](Getting-Started)
+- [Ages and Upgrades](Ages-and-Upgrades)
+- [Factions](Factions)
+- [Units](Units)
+- [Buildings](Buildings)
+- [Economy](Economy)
+- [Combat and Worker Safety](Combat-and-Worker-Safety)
+- [Controls and Saving](Controls-and-Saving)
+- [Troubleshooting](Troubleshooting)
